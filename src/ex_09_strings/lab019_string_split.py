@@ -49,6 +49,6 @@ Key points:
 # print(f"number : {number}")
 
 # 🎯 Mini challenge 2: Count words (interview program! 🎯)
-sentence = input("Enter a sentence: ")
-words = sentence.split()
-print(f"word_count: {len(words)}")
+# sentence = input("Enter a sentence: ")
+# words = sentence.split()
+# print(f"word_count: {len(words)}")
