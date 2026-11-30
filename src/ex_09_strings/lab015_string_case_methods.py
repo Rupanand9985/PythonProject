@@ -17,12 +17,12 @@
 # print(entered.upper() == expected.upper())
 
 # Lab 015 mini challenge: case-insensitive answer
-answer = input("Do you want to continue? (yes/no): ")
-clean_answer = answer.strip().lower()
-
-if clean_answer == "yes":
-    print("Continuing ✅")
-elif clean_answer == "no":
-    print("Stopped ❌")
-else:
-    print("Invalid answer ⚠️")
+# answer = input("Do you want to continue? (yes/no): ")
+# clean_answer = answer.strip().lower()
+#
+# if clean_answer == "yes":
+#     print("Continuing ✅")
+# elif clean_answer == "no":
+#     print("Stopped ❌")
+# else:
+#     print("Invalid answer ⚠️")
