@@ -26,16 +26,16 @@
 # else:
 #     print("Delivery Charge 80$")
 
-coupon_code = input("Enter Coupon Code:").strip().upper()
-
-if coupon_code == "SAVE10":
-    print("10% off applied")
-elif coupon_code == "SAVE20":
-    print("20% off applied")
-elif coupon_code == "":
-    print("please enter coupon code")
-else:
-    print("Invalid Coupon Code")
+# coupon_code = input("Enter Coupon Code:").strip().upper()
+#
+# if coupon_code == "SAVE10":
+#     print("10% off applied")
+# elif coupon_code == "SAVE20":
+#     print("20% off applied")
+# elif coupon_code == "":
+#     print("please enter coupon code")
+# else:
+#     print("Invalid Coupon Code")
 
 
 
