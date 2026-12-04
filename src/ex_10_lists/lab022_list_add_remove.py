@@ -61,17 +61,17 @@ Key points:
 
 # 🎯 Mini challenge: Collect test results
 
-test_cases = ["TC_101", "TC_102", "TC_103", "TC_104", "TC_105"]
-statuses = ["pass", "fail", "pass", "pass", "fail"]
-passed_tests = []
-failed_tests = []
-for i in range(len(test_cases)):
-    if statuses[i] == "pass":
-        passed_tests.append(test_cases[i])
-    else:
-        failed_tests.append(test_cases[i])
-pass_percent = len(passed_tests) * 100 / len(test_cases)
-
-print(f"Passed: {passed_tests}")
-print(f"Failed: {failed_tests}")
-print(f"Pass Percent: {pass_percent}")
+# test_cases = ["TC_101", "TC_102", "TC_103", "TC_104", "TC_105"]
+# statuses = ["pass", "fail", "pass", "pass", "fail"]
+# passed_tests = []
+# failed_tests = []
+# for i in range(len(test_cases)):
+#     if statuses[i] == "pass":
+#         passed_tests.append(test_cases[i])
+#     else:
+#         failed_tests.append(test_cases[i])
+# pass_percent = len(passed_tests) * 100 / len(test_cases)
+#
+# print(f"Passed: {passed_tests}")
+# print(f"Failed: {failed_tests}")
+# print(f"Pass Percent: {pass_percent}")
