@@ -51,11 +51,53 @@
 # print (f"Created: {len(emails)} test users")
 
 # Real-life task: page load checker ⚡
-pages = ["Home", "Search", "Cart", "Checkout"]
-load_times = [1.2, 3.8, 0.9, 2.6]
+# pages = ["Home", "Search", "Cart", "Checkout"]
+# load_times = [1.2, 3.8, 0.9, 2.6]
+#
+# for page, time in zip(pages, load_times):
+#     if time <= 2.5:
+#         print(f"{page}: {time}s is OK")
+#     else:
+#         print(f"{page}: {time}s too slow")
 
-for page, time in zip(pages, load_times):
-    if time <= 2.5:
-        print(f"{page}: {time}s is OK")
-    else:
-        print(f"{page}: {time}s too slow")
+# A: counter in the wrong place
+# for result in ["pass", "fail", "fail"]:
+#     count = 0
+#     if result == "fail":
+#         count += 1
+# print(count)
+#
+# # B: print in the wrong place
+# count = 0
+# for result in ["pass", "fail", "fail"]:
+#     if result == "fail":
+#         count += 1
+#     print(count)
+#
+# # C: a total, not a counter
+# total = 0
+# for price in [100, 250, 50]:
+#     total += price
+# print(total)
+
+# test_times = [12, 8, 15, 5, 20]    # seconds per test
+#
+# total_time = 0
+#
+# for t in test_times:
+#     total_time += t
+#
+# print(f"Total time: {total_time} seconds")
+
+score = int(input("Enter your score: "))
+
+if score >= 90:
+    print("Grade: A")
+elif score >= 80:
+    print("Grade: B")
+elif score >= 70:
+    print("Grade: C")
+elif score >= 60:
+    print("Grade: D")
+else:
+    print("Grade: F")

@@ -48,16 +48,61 @@
 #
 # assert is_sorted, "Sort 'High to Low' is broken"
 
+#
+# usernames = [" anand_qa", "ADMIN", "test user", "", "guest01 "]
+# valid_count = 0
+#
+# for user in usernames:
+#     clean = user.strip().lower()
+#     if clean != "" and " " not in clean:
+#         print(f" {user} is an valid username")
+#         valid_count += 1
+#     else:
+#         print(f" {user} is an invalid username")
+#
+# print(f"Valid: {valid_count}/{len(usernames)}")
+#
+# displayed_prices = [99, 249, 499, 1299]       # what the page shows
+#
+# expected_prices = sorted(displayed_prices)    # my own sorted copy
+#
+# if displayed_prices == expected_prices:       # Decide 🤔
+#     print("Sort works ✅")
+# else:
+#     print("Sort is broken ❌")
+#     print(f"Expected: {expected_prices}")
+#     print(f"Actual:   {displayed_prices}")
 
-usernames = [" anand_qa", "ADMIN", "test user", "", "guest01 "]
-valid_count = 0
+# menu = ["Home", "Products", "Cart", "Logout"]
+# results = ["pass", "fail", "pass", "fail", "pass"]
+# prices = [499, 99, 1299, 249]
+#
+# print("Cart" in menu)                 # A
+# print("cart" in menu)                 # B
+# print(menu.index("Cart"))             # C
+# print(results.count("fail"))          # D
+# print(sorted(prices))                 # E
+# print(prices)                         # F (after E!)
+# print(sorted(prices, reverse=True))   # G
+# print(prices.sort())                  # H
 
-for user in usernames:
-    clean = user.strip().lower()
-    if clean != "" and " " not in clean:
-        print(f" {user} is an valid username")
-        valid_count += 1
-    else:
-        print(f" {user} is an invalid username")
+# menu = ["Home", "Products", "Cart", "Orders", "Logout"]
+#
+# if "Logout" in menu:
+#     print("Logout link present ✅")
+#
+# if "Wishlist" not in menu:
+#     print("Wishlist missing ⚠️")
+#
+# print(f"Menu has {len(menu)} items")
+# print(f"Cart is item number {menu.index("Cart") + 1}")
 
-print(f"Valid: {valid_count}/{len(usernames)}")
+product_names = ["cable", "Keyboard", "monitor", "Mouse"]
+
+expected = sorted(product_names, key=str.lower)
+
+print(f"Expected sorted: {expected}")
+print(f"Actual: {product_names}")
+print (f"Sorted A_Z (ignoring case) : {product_names == expected}")
+
+
